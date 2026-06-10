@@ -1,0 +1,4 @@
+# No third-party Python packages required.
+# This project uses only the standard library (subprocess, pathlib, argparse, shutil, sys).
+# The only external dependency is ffmpeg, which must be installed at the OS level.
+# See README.md for ffmpeg installation instructions.
